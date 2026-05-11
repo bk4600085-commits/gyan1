@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tata Motors Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body style="background:#0b0f19;color:white;font-family:Arial">
+
+<h2 style="color:#facc15;">Tata Motors Dashboard</h2>
+
+<canvas id="salesChart"></canvas>
+
+<script>
+window.onload = function () {
+
+const years = ['FY17','FY18','FY19','FY20','FY21','FY22','FY23','FY24','FY25','FY26'];
+const sales = [269693,295846,301938,261068,249795,278454,345967,437928,470000,510000];
+
+new Chart(document.getElementById('salesChart'), {
+  type: 'line',
+  data: {
+    labels: years,
+    datasets: [{
+      label: 'Revenue',
+      data: sales
+    }]
+  }
+});
+
+};
+</script>
+
+</body>
+</html>
